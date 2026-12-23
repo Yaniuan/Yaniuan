@@ -4,7 +4,7 @@
 <div align="center">
 
   <!-- 动态打字机标题 (Fira Code 等宽字体 · 冰川蓝 #38BDF8 · 循环轮播) -->
-  <a href="https://x.anixuan.cc.cd/">
+  <a href="https://x.anixuan.org/">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=1200&color=38BDF8&center=true&vCenter=true&width=760&height=55&lines=Hi+there%2C+I'm+Yaniuan+%F0%9F%91%8B;Full-Stack+Developer+%26+AI+Agent+Builder;Cloudflare+Edge+%C2%B7+Quant+Systems+%C2%B7+Modern+Web" alt="Typing SVG" />
   </a>
 
@@ -17,11 +17,11 @@
 
   <!-- 社交导航胶囊 (for-the-badge 扁平化深色徽章) -->
   <p align="center">
-    <a href="https://x.anixuan.cc.cd/" target="_blank">
+    <a href="https://x.anixuan.org/" target="_blank">
       <img src="https://img.shields.io/badge/Blog-x.anixuan.cc.cd-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8&labelColor=161B22" alt="Website" />
     </a>
     &nbsp;
-    <a href="mailto:1711568401x@gmail.com">
+    <a href="mailto:1711568401yyx@gmail.com">
       <img src="https://img.shields.io/badge/Email-1711568401x%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161B22" alt="Email" />
     </a>
     &nbsp;
