@@ -18,11 +18,11 @@
   <!-- 社交导航胶囊 (for-the-badge 扁平化深色徽章) -->
   <p align="center">
     <a href="https://x.anixuan.org/" target="_blank">
-      <img src="https://img.shields.io/badge/Blog-x.anixuan.cc.cd-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8&labelColor=161B22" alt="Website" />
+      <img src="https://img.shields.io/badge/Blog-x.anixuan.org-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8&labelColor=161B22" alt="Website" />
     </a>
     &nbsp;
     <a href="mailto:1711568401yyx@gmail.com">
-      <img src="https://img.shields.io/badge/Email-1711568401x%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161B22" alt="Email" />
+      <img src="https://img.shields.io/badge/Email-1711568401yyx%40gmail.com-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335&labelColor=161B22" alt="Email" />
     </a>
     &nbsp;
     <a href="https://github.com/Yaniuan" target="_blank">
